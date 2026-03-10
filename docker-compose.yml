@@ -1,0 +1,13 @@
+services: 
+  gym:
+   build: .
+   container_name: gym
+   image: mklg  
+   ports: 
+     - "5173:5173"
+   networks:
+     - gym
+   restart: unless-stopped
+
+networks:
+   gym:
